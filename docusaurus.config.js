@@ -67,6 +67,8 @@ const config = {
     ],
   ],
 
+  plugins: ['docusaurus-plugin-copy-page-button'],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
